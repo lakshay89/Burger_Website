@@ -1,0 +1,64 @@
+.Section1{
+    background-image: url('../Food_Assets/assets/hero/hero-1.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+.content h1 span{
+    font-size: 100px;
+    color:white;
+    font-weight: 700;
+    font-family: var(--oswald-font);
+    
+}
+.content h1{
+    font-size: 50px;
+    color:white;
+    font-weight: 600;
+    font-family: var(--oswald-font);
+
+}
+.content .btn{
+    background-color:#f7ba1d;
+    padding:15px 50px;
+    color:white;
+}
+.price{
+    top:100px;
+    right:10px;
+    position:absolute;
+    background-image: url('../Food_Assets/assets/hero/price-badge-yellow.png');
+    overflow: hidden;
+    width:150px;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    height:150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.section1 .container .row #one11{
+    position:relative;
+}
+.price h5 span{font-size:20px;}
+.glowing-button {
+  padding: 12px 24px;
+  background: transparent;
+  color: #f7ba1e;
+  border: 2px solid #f7ba1e;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 0 5px #f7ba1e, 0 0 10px #f7ba1e;
+  transition: all 0.3s ease;
+}
+
+.glowing-button:hover {
+  background: #f7ba1e;
+  color: #000;
+  box-shadow: 0 0 10px #f7ba1e, 0 0 20px #f7ba1e, 0 0 40px #f7ba1e;
+}

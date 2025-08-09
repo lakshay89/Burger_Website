@@ -1,0 +1,155 @@
+.about{
+    padding-top:80px;
+    padding-bottom:300px;
+    background: url(../Food_Assets/assets/about/about-1.jpg) no-repeat center center/cover;
+    width:100%;
+}
+.card-title{
+    font-size: 3.5rem;
+}
+.card-text{
+    color:var(--grey);
+    padding:20px 30px;
+    font-size:19px;    
+}
+.card-title1{
+    font-size: 1.6rem;
+}
+.card-text1{
+    color:var(--grey);
+    padding:20px 30px;
+    font-size:12px;
+}
+.about_wrapper{
+    padding-top:50px;
+    padding-bottom:70px;
+    background-color:var(--yellow);
+}
+.card12 img:hover{
+    transform:scale(1.11);
+    overflow: hidden;
+}
+.card12{
+    overflow-x:hidden !important;
+    overflow-y:hidden !important;
+}
+.adds{
+    .col-lg-4{
+        background:url(../Food_Assets/assets/menu/ads-1.jpg) no-repeat center center/cover;
+    }
+    .col-lg-7{
+        background:url(../Food_Assets/assets/menu/ads-2.jpg) no-repeat center center/cover;
+    }
+}
+.wishlist i:hover,
+.add_to_cart i:hover {
+  color: #e3000e;
+  /* background-color: #e3000e; */
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+.bg_parallax_scroll{
+    background:url(../Food_Assets/assets/parallax/bg.jpg) no-repeat center center/cover;
+    width:100%;
+    background-attachment: fixed;
+    height: 70vh;
+    margin:70px 0 0 0;
+}
+.shop .container .row .col-lg-6 {
+    h3{
+        font-family:100 !important;
+        color:#e3000e;
+        /* font-size:1rem; */
+    }
+   
+}
+.shop .container .row .col-lg-6 h1{font-size:60px; padding:10px 0;}
+
+
+
+
+.brand_row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px; /* space between logos */
+  flex-wrap: nowrap; /* prevents wrapping to next line */
+  overflow-x: auto;  /* adds scroll if screen is small */
+}
+
+.brand_img {
+  width: 180px;
+  flex: 0 0 auto; /* don't shrink */
+}
+
+.brand_img img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.blog {
+  background: url(../Food_Assets/assets/blog/reviews.jpg) no-repeat center center/cover;
+  width: 100%;
+  background-attachment: fixed;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+}
+
+.blog .testimonial-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.blog .testimonial-content img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  margin-bottom: 20px;
+}
+
+.blog .testimonial-content p {
+  color: #fff;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.blog .testimonial-content h5 {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.blog .star i {
+  color: gold;
+  margin: 0 3px;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .blog {
+    height: 60vh;
+    padding: 20px;
+  }
+
+  .blog .testimonial-content p {
+    font-size: 1rem;
+  }
+
+  .blog .testimonial-content h5 {
+    font-size: 1rem;
+  }
+}
